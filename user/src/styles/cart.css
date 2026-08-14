@@ -1,0 +1,266 @@
+/* d:/FinalYearProject-TECH-FARM-main/user/src/styles/cart.css */
+
+/* General Cart Page Styling */
+.cart-page-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.cart-page-container h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--agriculture-primary);
+    margin-bottom: 40px;
+    text-align: center;
+    border-bottom: 2px solid var(--agriculture-light);
+    padding-bottom: 20px;
+}
+
+/* Status Containers (Loading, Error, Empty) */
+.cart-status-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+    text-align: center;
+    color: var(--text-secondary);
+}
+
+.cart-status-container .loading-spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid var(--agriculture-light);
+    border-top: 4px solid var(--agriculture-primary);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 20px;
+}
+
+.cart-status-container.error h3 {
+    color: #c0392b;
+    margin-top: 20px;
+}
+
+.cart-status-container.empty h2 {
+    font-size: 2rem;
+    color: var(--agriculture-primary);
+    margin: 20px 0 10px;
+}
+
+.cart-status-container.empty p {
+    margin-bottom: 30px;
+}
+
+.cart-status-container .agriculture-btn {
+    padding: 12px 30px;
+}
+
+/* Cart Layout */
+.cart-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Cart Items List */
+.cart-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cart-item-card {
+    display: grid;
+    grid-template-columns: 120px 1fr auto;
+    gap: 20px;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    border-radius: var(--border-radius-xl);
+    box-shadow: var(--shadow-md);
+    transition: var(--transition-normal);
+}
+
+.cart-item-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.cart-item-image {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: var(--border-radius-lg);
+}
+
+.cart-item-details h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    /* color: var(--text-primary); */
+    margin: 0 0 8px 0;
+    color: black;
+}
+
+.cart-item-details a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.cart-item-details a:hover h3 {
+    color: var(--agriculture-primary);
+}
+
+.item-price {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 15px;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-control button {
+    background: var(--agriculture-light);
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--agriculture-primary);
+    transition: var(--transition-fast);
+}
+
+.quantity-control button:hover {
+    background: var(--agriculture-primary);
+    color: white;
+}
+
+.quantity-control span {
+    font-weight: 600;
+    font-size: 1.1rem;
+    min-width: 20px;
+    text-align: center;
+}
+
+.cart-item-actions {
+    text-align: right;
+}
+
+.item-total-price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--agriculture-secondary);
+    margin-bottom: 15px;
+}
+
+.remove-btn {
+    background: transparent;
+    border: none;
+    color: #e74c3c;
+    cursor: pointer;
+    font-size: 1.2rem;
+    padding: 5px;
+    transition: var(--transition-fast);
+}
+
+.remove-btn:hover {
+    color: #c0392b;
+    transform: scale(1.1);
+}
+
+/* Cart Summary */
+.cart-summary {
+    background: white;
+    padding: 30px;
+    border-radius: var(--border-radius-xl);
+    box-shadow: var(--shadow-md);
+    position: sticky;
+    top: 100px;
+}
+
+.cart-summary h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--agriculture-primary);
+    margin-bottom: 25px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.summary-row span:first-child {
+    color: var(--text-secondary);
+}
+
+.summary-row span:last-child {
+    font-weight: 600;
+}
+
+.cart-summary hr {
+    border: 0;
+    border-top: 1px solid var(--agriculture-light);
+    margin: 20px 0;
+}
+
+.summary-row.total {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.checkout-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+    margin-top: 20px;
+    background: var(--agriculture-accent);
+    text-decoration: none;
+    color: white !important;
+}
+
+.checkout-btn:hover {
+    background: var(--sunset-orange);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 576px) {
+    .cart-item-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .cart-item-image {
+        margin: 0 auto;
+    }
+    .cart-item-actions {
+        text-align: center;
+        margin-top: 15px;
+    }
+    .quantity-control {
+        justify-content: center;
+    }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

@@ -1,0 +1,55 @@
+/* Styles for AddReview Component */
+
+.add-review-container {
+  background: #fdfdfd;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-top: 40px;
+  border: 1px solid #eee;
+}
+
+.add-review-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: var(--agriculture-primary);
+  text-align: center;
+}
+
+.review-textarea {
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  border: 2px solid #e0e0e0;
+  font-size: 1rem;
+  font-family: 'Inter', sans-serif;
+  resize: vertical;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  min-height: 120px;
+}
+
+.review-textarea:focus {
+  outline: none;
+  border-color: var(--agriculture-secondary);
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.2);
+}
+
+.submit-review-btn {
+  background: linear-gradient(135deg, var(--agriculture-primary), var(--agriculture-secondary));
+  border: none;
+  padding: 14px 30px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+  width: 100%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-review-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(46, 125, 50, 0.25);
+}

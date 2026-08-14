@@ -1,0 +1,227 @@
+/* Styles for Main Product Page (mainproduct.js) */
+
+.status-container {
+  text-align: center;
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid var(--agriculture-light);
+  border-top: 4px solid var(--agriculture-primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+.error-container i {
+  font-size: 3rem;
+  color: #e74c3c;
+  margin-bottom: 20px;
+}
+
+.error-container h3 {
+  color: #c0392b;
+}
+
+.error-container p {
+  color: #7f8c8d;
+  margin-bottom: 30px;
+}
+
+.product-page-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.product-page-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: flex-start;
+}
+
+.product-image-container {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.product-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.product-image:hover {
+  transform: scale(1.05);
+}
+
+.product-details-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--agriculture-primary);
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.product-price {
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: var(--agriculture-secondary);
+  margin-bottom: 5px;
+}
+
+.per-item-price {
+  font-size: 1rem;
+  color: #7f8c8d;
+  margin-bottom: 30px;
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.quantity-btn {
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--agriculture-light);
+  background: white;
+  font-size: 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: var(--agriculture-primary);
+}
+
+.quantity-btn:hover {
+  background: var(--agriculture-light);
+  border-color: var(--agriculture-primary);
+}
+
+.quantity-display {
+  width: 60px;
+  height: 40px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 36px;
+  border-top: 2px solid var(--agriculture-light);
+  border-bottom: 2px solid var(--agriculture-light);
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  position: relative;
+}
+
+.cart-success-message {
+  position: absolute;
+  bottom: -40px;
+  left: 0;
+  background-color: var(--agriculture-light);
+  color: var(--agriculture-primary);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  animation: fadeInOut 3s forwards;
+}
+
+.btn-buy-now {
+  background: var(--agriculture-primary);
+  color: white;
+}
+
+.btn-add-to-cart {
+  background: transparent;
+  color: var(--agriculture-primary);
+  border: 2px solid var(--agriculture-primary);
+}
+
+.btn-add-to-cart:hover {
+  background: var(--agriculture-primary);
+  color: white;
+}
+
+.btn-go-to-cart {
+  background: transparent;
+  color: var(--agriculture-secondary);
+  border: 2px solid var(--agriculture-secondary);
+}
+
+.btn-go-to-cart:hover {
+  background: var(--agriculture-secondary);
+  color: white;
+}
+
+.cart-count-badge {
+  background-color: var(--agriculture-accent);
+  color: white;
+  border-radius: 10px;
+  padding: 3px 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-left: 8px;
+  line-height: 1;
+  min-width: 20px;
+  text-align: center;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--agriculture-primary);
+  border-bottom: 2px solid var(--agriculture-light);
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; transform: translateY(10px); }
+  20% { opacity: 1; transform: translateY(0); }
+  80% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(10px); }
+}
+
+@media (max-width: 768px) {
+  .product-page-grid {
+    grid-template-columns: 1fr;
+  }
+  .product-title {
+    font-size: 2rem;
+  }
+  .action-buttons {
+    flex-direction: column;
+  }
+  .cart-success-message {
+    bottom: -80px;
+  }
+}

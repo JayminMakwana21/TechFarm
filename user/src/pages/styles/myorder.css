@@ -1,0 +1,245 @@
+/* Title */
+.orders-title {
+  text-align: center;
+  margin: 40px 0;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--agriculture-primary);
+  border-bottom: 2px solid var(--agriculture-light);
+  padding-bottom: 20px;
+}
+
+/* Container */
+.orders-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Order Group Card */
+.order-group-card {
+  background: var(--white);
+  border-radius: var(--border-radius-xl);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  transition: var(--transition-normal);
+}
+
+.order-group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  background: var(--agriculture-light);
+  border-bottom: 1px solid #ddd;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.header-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-secondary);
+}
+
+.header-info svg {
+  color: var(--agriculture-primary);
+  font-size: 1.2rem;
+}
+
+.header-info div {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-info strong {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.header-info span {
+  font-size: 0.95rem;
+}
+
+.invoice-link {
+  background: var(--agriculture-primary);
+  color: white;
+  padding: 8px 16px;
+  border-radius: var(--border-radius-full);
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: var(--transition-normal);
+}
+
+.invoice-link:hover {
+  background: var(--agriculture-dark);
+  transform: translateY(-2px);
+}
+
+/* Items within an order */
+.order-items-container {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.order-item-card {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 20px;
+  align-items: center;
+  padding: 15px;
+  border-radius: var(--border-radius-lg);
+  transition: var(--transition-fast);
+  cursor: pointer;
+}
+
+.order-item-card:hover {
+  background: var(--agriculture-light);
+}
+
+.order-item-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: var(--border-radius-md);
+}
+
+.order-item-details .item-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 8px 0;
+}
+
+.order-item-details .item-info {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* No Orders State */
+.no-orders-container {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+  border-radius: var(--border-radius-xl);
+  box-shadow: var(--shadow-md);
+}
+
+.no-orders-container h3 {
+  font-size: 1.8rem;
+  color: var(--agriculture-primary);
+  margin-bottom: 15px;
+}
+
+.no-orders-container p {
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+}
+
+.no-orders-container .agriculture-btn {
+  padding: 12px 30px;
+}
+
+/* Status Containers */
+.status-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.status-container .loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid var(--agriculture-light);
+  border-top: 4px solid var(--agriculture-primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+.status-container.error h3 {
+  color: #c0392b;
+  margin: 20px 0 10px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.status-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: white;
+  min-width: 90px;
+  text-align: center;
+}
+
+.status-processing {
+  background-color: #ffc107; /* Amber */
+  color: #212529;
+}
+
+.status-shipped {
+  background-color: #17a2b8; /* Info Blue */
+}
+
+.status-delivered {
+  background-color: #28a745; /* Success Green */
+}
+
+.status-cancelled {
+  background-color: #dc3545; /* Danger Red */
+}
+
+.status-icon-processing {
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
